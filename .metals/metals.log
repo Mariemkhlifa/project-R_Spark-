@@ -1,0 +1,1015 @@
+2026.01.11 17:16:51 INFO  Started: Metals version 1.6.4 in folders 'C:\projet_KNN' for client Visual Studio Code 1.107.1.
+2026.01.11 17:16:54 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.11 17:16:55 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+janv. 11, 2026 5:16:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+janv. 11, 2026 5:16:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+janv. 11, 2026 5:16:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.01.11 17:16:56 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 17:16:57 WARN  no build tool detected in workspace 'C:\projet_KNN'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.11 17:16:57 WARN  Build server is not auto-connectable.
+2026.01.11 17:16:56 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.11 17:17:04 INFO  time: code lens generation in 7.1s
+2026.01.11 19:29:45 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.11 19:29:45 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+janv. 11, 2026 7:29:46 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+2026.01.11 19:29:46 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:29:46 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:29:46 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+janv. 11, 2026 7:29:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12
+2026.01.11 19:29:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:29:48 INFO  time: code lens generation in 1.45s
+janv. 11, 2026 7:29:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16
+janv. 11, 2026 7:29:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17
+2026.01.11 19:29:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:29:48 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:29:48 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:29:49 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:29:49 INFO  empty definition using pc, found symbol in pc: java/lang/String#split(+3). (full report at: "C:\projet_KNN\.metals\.reports\metals-full\2026-01-11\r_empty-definition_19-29-49-819.md")
+2026.01.11 19:29:49 INFO  Created report: Optional[file:///C:/projet_KNN/src/NBMapper.java]
+2026.01.11 19:29:49 INFO  empty definition using pc, found symbol in pc: java/lang/String#split(+3). (full report at: "C:\projet_KNN\.metals\.reports\metals-full\2026-01-11\r_empty-definition_19-29-49-819.md")
+2026.01.11 19:30:23 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:30:24 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+janv. 11, 2026 7:30:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 24
+2026.01.11 19:30:23 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:30:24 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:30:24 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:30:24 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:30:40 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.11 19:30:40 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.11 19:30:40 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.11 19:30:40 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.11 19:30:40 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.11 19:30:42 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.11 19:30:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.11 19:31:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:31:51 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.11 19:31:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:31:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:31:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:31:52 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:31:52 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:31:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:31:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:31:55 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:31:55 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:31:55 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.11 19:31:56 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:32:12 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:32:12 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.11 19:32:13 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:32:12 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:32:14 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:32:14 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:32:15 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:32:16 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.11 19:32:16 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:39:09 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:39:12 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:40:51 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:40:55 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:40:58 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:40:59 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.11 19:40:59 INFO  Created report: Optional[file:///C:/projet_KNN/src/NBReducer.java]
+2026.01.11 19:40:59 INFO  QDox parse error in file:///C:/projet_KNN/src/NBReducer.java (full report at: "C:\projet_KNN\.metals\.reports\metals-full\2026-01-11\r_qdox-error_19-40-59-273.md")
+2026.01.11 19:40:59 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:40:59 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:40:59 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:00 WARN  Running javac-semanticdb failed for file:///C:/projet_KNN/src/NBReducer.java. Output:
+
+2026.01.11 19:41:00 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:40:59 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:40:59 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:00 WARN  Running javac-semanticdb failed for file:///C:/projet_KNN/src/NBReducer.java. Output:
+
+2026.01.11 19:41:01 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:01 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.11 19:41:00 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:03 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:03 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:03 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:04 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:04 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:05 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:05 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:06 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:08 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:10 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:13 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:13 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:13 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:13 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:14 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:14 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:14 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:16 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:18 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:18 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:19 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.11 19:41:19 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:20 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:20 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:19 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:19 WARN  Running javac-semanticdb failed for file:///C:/projet_KNN/src/NBReducer.java. Output:
+
+2026.01.11 19:41:21 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.11 19:41:21 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:22 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:25 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:27 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.11 19:41:29 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:29 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.11 19:41:29 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:30 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:32 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:32 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:33 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.11 19:41:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:36 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:36 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:40 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:42 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:43 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:43 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:44 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:46 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:46 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:47 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.11 19:41:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:47 WARN  Running javac-semanticdb failed for file:///C:/projet_KNN/src/NBMapper.java. Output:
+
+2026.01.11 19:41:48 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.11 19:41:48 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:41:57 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.11 19:41:57 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:44:03 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:44:03 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:44:04 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:44:04 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:44:05 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:44:06 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:44:06 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.11 19:44:06 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:44:06 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:47:38 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:47:38 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:47:38 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:47:38 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:47:40 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:47:40 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:47:40 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.11 19:47:41 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:48:02 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:50:03 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.11 19:50:05 INFO  Shutting down server
+2026.01.11 19:50:05 INFO  shutting down Metals
+2026.01.11 19:50:05 INFO  Exiting server
+2026.01.12 13:08:36 INFO  Started: Metals version 1.6.4 in folders 'C:\projet_KNN' for client Visual Studio Code 1.108.0.
+2026.01.12 13:08:38 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.12 13:08:39 WARN  no build tool detected in workspace 'C:\projet_KNN'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.12 13:08:39 WARN  Build server is not auto-connectable.
+2026.01.12 13:08:39 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.12 13:53:40 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:41 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+janv. 12, 2026 1:53:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.01.12 13:53:41 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:43 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:44 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:52 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:52 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:53 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.12 13:53:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:54 INFO  time: code lens generation in 1.76s
+2026.01.12 13:53:54 INFO  time: code lens generation in 1.28s
+2026.01.12 13:53:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:54 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:54 WARN  Running javac-semanticdb failed for file:///C:/projet_KNN/src/NBMapper.java. Output:
+
+2026.01.12 13:53:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 13:53:54 WARN  Running javac-semanticdb failed for file:///C:/projet_KNN/src/NBMapper.java. Output:
+
+2026.01.12 13:53:55 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.12 13:53:55 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.12 14:01:56 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.12 14:01:57 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.12 14:01:58 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.12 14:01:58 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.12 14:01:58 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.12 14:01:59 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.12 14:02:00 INFO  time: code lens generation in 1.59s
+2026.01.12 14:03:08 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.12 19:42:20 INFO  Shutting down server
+2026.01.12 19:42:20 INFO  shutting down Metals
+2026.01.12 19:42:20 INFO  Exiting server
+2026.01.13 18:06:59 INFO  Started: Metals version 1.6.4 in folders 'C:\projet_KNN' for client Visual Studio Code 1.108.0.
+2026.01.13 18:07:01 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.13 18:07:01 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:07:01 WARN  no build tool detected in workspace 'C:\projet_KNN'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.13 18:07:02 WARN  Build server is not auto-connectable.
+2026.01.13 18:07:02 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.13 18:07:02 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:07:05 INFO  time: code lens generation in 3.47s
+2026.01.13 18:11:35 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:11:35 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:17:05 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:17:07 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:17:07 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:08 WARN  Running javac-semanticdb failed for file:///C:/projet_KNN/src/NBMapper.java. Output:
+
+2026.01.13 18:17:08 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+janv. 13, 2026 6:17:09 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13
+2026.01.13 18:17:09 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+janv. 13, 2026 6:17:09 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17
+2026.01.13 18:17:09 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:10 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:11 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:12 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:14 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:14 WARN  Running javac-semanticdb failed for file:///C:/projet_KNN/src/NBMapper.java. Output:
+
+2026.01.13 18:17:14 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:15 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:17:15 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:17 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:17 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:17 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:18 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+janv. 13, 2026 6:17:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 37
+2026.01.13 18:17:18 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:18 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:18 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:19 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:19 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:19 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:19 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:19 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:19 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:20 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:20 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:17:20 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:17:21 INFO  time: code lens generation in 1.47s
+2026.01.13 18:17:21 INFO  time: code lens generation in 1.2s
+2026.01.13 18:18:36 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:18:36 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:18:36 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:18:36 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:18:36 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:18:36 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:29:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:29:48 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:29:48 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:29:51 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:29:51 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:29:51 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:29:51 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:29:51 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:29:52 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:29:52 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:29:52 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:29:54 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:29:54 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:29:54 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:29:55 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:30:10 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:30:10 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:30:12 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:30:12 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:30:12 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:30:13 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:30:13 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:31:50 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:31:50 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:32:02 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:32:03 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:32:03 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:32:05 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:32:07 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:33:07 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:33:09 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:09 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:33:09 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:09 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:10 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:11 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:11 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:12 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:13 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:33:13 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:18 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:18 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:18 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:18 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:33:18 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:19 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:33:20 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:33:21 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:33:21 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:33:20 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:33:22 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:33:23 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:33:23 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:33:24 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:33:24 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:33:24 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:33:25 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:35:23 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:40:50 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:40:50 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:41:40 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:41:40 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:41:40 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:41:40 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:41:42 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:38 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:39 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:39 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:39 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:39 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:41 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:42 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:44 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:47 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:53 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:55 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:55 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:55 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:42:56 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:42:55 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:43:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:43:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:43:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:43:18 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:43:18 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:43:19 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:43:19 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:43:19 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:43:19 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:43:20 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:43:20 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:43:30 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:30 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:43:30 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:30 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+janv. 13, 2026 6:43:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 276
+2026.01.13 18:43:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:34 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:34 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:38 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:38 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:38 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:39 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:43:39 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:40 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:43:40 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:47:59 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:47:59 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:47:59 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:48:00 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:48:01 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:48:01 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:48:14 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:48:14 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:48:14 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:48:14 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:48:16 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:48:16 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:48:16 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:48:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:48:17 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:48:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:48:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:48:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:48:45 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.13 18:48:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:48:56 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:48:57 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:16 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:16 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:16 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:16 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:17 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:18 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:20 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:20 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:20 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:20 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:20 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.13 18:49:20 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:21 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:22 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:22 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:22 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:23 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+janv. 13, 2026 6:49:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 365
+2026.01.13 18:49:23 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:23 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:24 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:26 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:26 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:26 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:27 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:28 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.13 18:49:28 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:28 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:47 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:47 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:49 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:49 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:49 INFO  Created report: Optional[file:///C:/projet_KNN/src/NBDriver.java]
+2026.01.13 18:49:49 INFO  empty definition using pc, found symbol in pc: _empty_/Text# (full report at: "C:\projet_KNN\.metals\.reports\metals-full\2026-01-13\r_empty-definition_18-49-49-486.md")
+2026.01.13 18:49:49 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:51 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:51 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:51 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:51 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:52 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:53 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:54 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:53 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:53 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:54 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:54 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:49:55 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.13 18:49:55 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:53:15 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:15 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:53:15 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:15 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:15 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:17 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:17 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:19 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:19 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:19 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:20 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:20 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:22 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:22 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:23 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:23 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:53:23 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:53:37 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:37 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:53:37 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:37 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:37 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:38 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:40 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:41 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:41 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:42 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:42 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:45 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:45 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:46 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:47 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:47 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:48 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:53:48 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:53:48 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:19 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:19 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:19 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:20 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:55:20 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:22 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:22 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:22 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:23 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:55:23 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:24 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:25 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:36 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:36 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:55:39 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:39 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:55:39 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:39 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:41 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:41 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:41 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:41 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:42 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:42 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:43 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:55:43 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:42 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:43 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:43 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:44 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:55:44 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:55:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:55:46 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.13 18:55:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:55:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:55:47 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:55:47 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:55:48 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:55:48 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:55:48 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:55:49 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.13 18:55:49 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:59:33 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 18:59:36 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:59:36 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:59:36 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:59:36 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:59:38 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:59:40 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:59:40 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:59:40 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:59:41 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 18:59:41 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:59:41 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:59:44 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 18:59:44 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:59:44 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:59:44 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:59:44 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:59:45 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:59:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:59:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:59:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:59:48 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 18:59:48 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 18:59:49 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:01:46 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:05 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:05 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:05 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:06 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:06 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:06 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:07 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 19:02:06 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:08 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:08 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:08 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:08 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:09 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 19:02:09 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:09 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:48 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 19:02:50 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 19:02:50 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 19:02:50 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 19:02:50 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 19:02:52 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 19:02:53 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 19:02:53 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 19:02:55 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 19:02:55 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:58:16 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:58:18 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:58:20 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:58:43 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:58:43 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:58:44 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 21:58:44 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:58:44 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:58:44 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:58:45 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:58:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:58:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:58:47 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:58:48 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 21:58:48 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:58:58 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:58:58 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 21:58:58 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:58:58 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:58:59 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:58:59 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:59:00 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:59:00 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:59:00 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:59:01 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 21:59:01 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:59:08 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:59:08 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:59:13 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:59:15 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 21:59:16 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:59:16 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 21:59:17 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:59:16 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:59:38 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 21:59:39 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:39 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.13 21:59:39 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:39 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:41 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:41 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:41 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:42 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:42 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:42 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:48 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:48 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:48 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:49 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:50 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:50 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:50 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 21:59:51 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.13 21:59:51 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 22:00:28 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 22:01:50 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 22:06:02 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 22:08:16 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 22:08:17 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.13 22:08:31 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:08:31 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 22:08:31 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:08:31 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:08:32 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:08:32 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:08:44 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:08:45 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 22:08:45 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:08:44 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:08:45 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:08:45 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:09:15 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:09:15 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:11:57 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:11:57 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 22:11:57 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:11:57 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:11:58 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:11:58 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:11:59 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:11:59 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:11:59 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:12:00 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.13 22:12:00 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:12:51 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:12:52 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.13 22:13:33 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:13:33 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 22:13:33 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:13:33 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:13:35 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:13:35 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:13:36 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:13:36 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:13:37 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 22:13:37 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:17:23 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:17:26 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:17:26 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:17:29 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:17:29 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:19:06 INFO  Shutting down server
+2026.01.13 22:19:06 INFO  shutting down Metals
+2026.01.13 22:19:06 INFO  Exiting server
+2026.01.13 22:27:50 INFO  Started: Metals version 1.6.4 in folders 'C:\projet_KNN' for client Visual Studio Code 1.108.0.
+2026.01.13 22:27:52 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.13 22:27:52 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:27:54 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:27:54 WARN  no build tool detected in workspace 'C:\projet_KNN'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.13 22:27:54 WARN  Build server is not auto-connectable.
+2026.01.13 22:27:54 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.13 22:27:54 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.13 22:27:57 INFO  time: code lens generation in 3.36s
+2026.01.14 12:44:49 INFO  Shutting down server
+2026.01.14 12:44:49 INFO  shutting down Metals
+2026.01.14 12:44:49 INFO  Exiting server
+2026.01.14 12:50:38 INFO  Started: Metals version 1.6.4 in folders 'C:\projet_KNN' for client Visual Studio Code 1.108.0.
+2026.01.14 12:50:40 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.14 12:50:40 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 12:50:41 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 12:50:42 WARN  no build tool detected in workspace 'C:\projet_KNN'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.14 12:50:42 WARN  Build server is not auto-connectable.
+2026.01.14 12:50:42 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.14 12:50:42 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 12:50:45 INFO  time: code lens generation in 2.84s
+2026.01.14 13:07:15 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:07:15 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:07:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:07:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:07:18 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.14 13:07:18 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:07:49 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 13:07:49 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:49 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:49 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:50 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:50 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:50 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:51 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:50 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:52 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:52 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:52 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:53 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:07:53 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 13:07:53 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 13:08:07 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:07 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.14 13:08:08 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:07 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:07 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:08 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:08 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:08 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:09 INFO  Created report: Optional[file:///C:/projet_KNN/src/NBReducer.java]
+2026.01.14 13:08:09 INFO  empty definition using pc, found symbol in pc: _empty_/Text# (full report at: "C:\projet_KNN\.metals\.reports\metals-full\2026-01-14\r_empty-definition_13-08-09-275.md")
+2026.01.14 13:08:08 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:10 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:10 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:10 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:11 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.14 13:08:11 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 13:08:23 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.14 13:08:23 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:08:23 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:08:23 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:08:23 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:08:24 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:08:24 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:08:25 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:08:25 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:08:25 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:08:26 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.14 13:08:26 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:16:35 INFO  Shutting down server
+2026.01.14 13:16:35 INFO  shutting down Metals
+2026.01.14 13:16:35 INFO  Exiting server
+2026.01.14 13:17:26 INFO  Started: Metals version 1.6.4 in folders 'C:\projet_KNN' for client Visual Studio Code 1.108.0.
+2026.01.14 13:17:29 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.14 13:17:29 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:17:30 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:17:30 WARN  no build tool detected in workspace 'C:\projet_KNN'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.14 13:17:30 WARN  Build server is not auto-connectable.
+2026.01.14 13:17:30 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.14 13:17:31 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 13:17:34 INFO  time: code lens generation in 3.22s
+2026.01.14 14:15:13 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 14:15:14 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 14:15:14 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+janv. 14, 2026 2:15:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+2026.01.14 14:15:14 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 16:46:59 INFO  Started: Metals version 1.6.4 in folders 'C:\projet_KNN' for client Visual Studio Code 1.108.0.
+2026.01.14 16:47:04 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.14 16:47:05 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 16:47:05 WARN  no build tool detected in workspace 'C:\projet_KNN'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.14 16:47:06 WARN  Build server is not auto-connectable.
+2026.01.14 16:47:06 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 16:47:06 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 16:47:09 INFO  time: code lens generation in 3.66s
+2026.01.14 17:23:12 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:23:14 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:23:16 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:47 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 17:25:47 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:49 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:51 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:51 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:53 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:53 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:55 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:56 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 17:25:56 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:56 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:56 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:57 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 17:25:57 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:58 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+janv. 14, 2026 5:25:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 44
+2026.01.14 17:25:58 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+janv. 14, 2026 5:25:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 46
+2026.01.14 17:25:58 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:58 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+janv. 14, 2026 5:25:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 47
+2026.01.14 17:25:58 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:25:59 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+janv. 14, 2026 5:25:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 50
+2026.01.14 17:25:59 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+janv. 14, 2026 5:25:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 53
+janv. 14, 2026 5:25:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 52
+2026.01.14 17:25:59 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:26:00 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:26:00 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:26:02 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:26:02 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:26:14 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:26:14 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+janv. 14, 2026 5:26:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 69
+2026.01.14 17:26:20 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:26:23 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:26:25 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.14 17:26:25 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+janv. 14, 2026 5:26:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 72
+2026.01.14 17:26:25 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:25 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:26 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:27 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:58 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:58 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:58 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:26:59 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.14 17:26:59 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:27:00 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:27:01 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:27:01 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:28:10 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:28:10 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:28:10 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:28:13 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:28:13 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:28:15 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:28:15 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:28:16 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.14 17:28:16 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:16 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:17 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:27 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:27 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+janv. 14, 2026 5:28:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 142
+2026.01.14 17:28:32 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:32 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:32 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:33 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:33 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:33 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:33 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:33 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:34 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:34 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:35 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:35 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:35 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:36 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:28:36 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:29:41 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:29:41 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:30:02 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+janv. 14, 2026 5:30:03 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 163
+2026.01.14 17:30:02 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:30:02 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:30:02 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:30:03 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:30:03 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:30:04 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:30:03 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:30:03 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:30:04 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:30:05 WARN  no build target for: C:\projet_KNN\src\NBReducer.java
+2026.01.14 17:30:05 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:31:07 INFO  no build target found for C:\projet_KNN\src\NBReducer.java. Using fallback presentation compiler.
+2026.01.14 17:31:07 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:08 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.14 17:31:07 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:08 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:10 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:10 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:17 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:29 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:29 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:30 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:30 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:30 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:31 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:33 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:35 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:37 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:37 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:38 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:38 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:40 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:31:42 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:32:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:32:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:32:53 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:00 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:20 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:21 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:20 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:20 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:21 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:22 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.14 17:33:22 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:26 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:27 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:27 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:27 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:28 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:28 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:29 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:29 WARN  no build target for: C:\projet_KNN\src\NBMapper.java
+2026.01.14 17:33:29 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:33:30 INFO  no build target found for C:\projet_KNN\src\NBMapper.java. Using fallback presentation compiler.
+2026.01.14 17:34:00 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:00 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 17:34:00 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:00 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:01 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:01 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:01 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:01 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:02 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:02 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:02 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:02 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:45 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 17:34:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:34:46 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 17:34:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:35:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:35:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:35:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:35:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:35:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:35:44 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:35:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:35:45 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:35:46 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.14 17:35:47 WARN  no build target for: C:\projet_KNN\src\NBDriver.java
+2026.01.14 17:35:47 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.15 12:26:32 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
+2026.01.15 12:51:27 INFO  no build target found for C:\projet_KNN\src\NBDriver.java. Using fallback presentation compiler.
